@@ -8,7 +8,7 @@ export const profile = {
   phone: "9345926753",
   linkedin: "https://www.linkedin.com/in/kishore-n-qa",
   github: "https://github.com/KISHORE15404",
-  resume: "/Kishore_N_QA_Resume.pdf",
+  resume: "/Kishore_N_QA.pdf",
   photo: "/photo.jpg",
   summary:
     "QA Automation Engineer with 1+ year of experience designing and executing manual and automated test suites for enterprise SaaS platforms and developer tools, including AI-driven VS Code extensions. I build scalable automation frameworks with Playwright, TypeScript and the Page Object Model, covering API, UI, accessibility and performance testing, and ship them through CI/CD with GitHub Actions and Allure reporting.",
